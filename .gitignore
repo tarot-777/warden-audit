@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Generated audit reports may contain real host findings — don't commit them.
+*-audit-report.md
